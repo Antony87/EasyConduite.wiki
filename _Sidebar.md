@@ -1,1 +1,0 @@
-[Author's site](http://site.antonyweb.net/index.php?static1/easyconduite)
