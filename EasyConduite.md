@@ -9,17 +9,6 @@ EasyConduite helps the stage manager of small theatre companies to play several 
 * Use a chronometer for the performance timing.
 * Manage Fade In/Out
 
-### TODO v 2 ###
- * Manage audio tracks on the timeline of the performance.
- * Message to show the next track before playing it.
- * Adjustment of volume and balance from a smartphone (websockets HTML5 appli)
-
-Cross-platform by using Java 8. JavaFX
-
-## Prerequisites ##
-Java SE 8_0_x must be installed.
-https://www.java.com/fr/download/manual.jsp
-
 ## Author's site ##
 (French) http://site.antonyweb.net/index.php?static1/easyconduite
 
