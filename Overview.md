@@ -1,4 +1,4 @@
-# # EasyConduite
+# EasyConduite
 
 ## A “sampler” for drama groups.
 EasyConduite was born for a super simple need: to set off sound effects or music by pressing a key.  This is what makes the application resemble a sampler.
