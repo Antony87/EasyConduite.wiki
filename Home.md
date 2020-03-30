@@ -1,16 +1,18 @@
-# EasyConduite - a super simple sampler #
-
 EasyConduite helps the stage manager of small theatre companies to play several audio tracks at the right time during the performance.
 
-## Features v 1.2 (current) ##
+## Features v 3.0 ##
 * Loading several audio tracks independently.
 * Play/stop a track from a keyboard key.
 * Adjust volume during playing.
-* Use a chronometer for the performance timing.
 * Manage Fade In/Out
+* **Remote player like KODI is now supported**
+* Use Material Design with Jfoenix
+* Cue features for manage events.
 
-## Author's site ##
-(French) http://site.antonyweb.net/index.php?static1/easyconduite
+Cross-platform by using Java 11. JavaFX
 
-![EasyConduite on stage](http://site.antonyweb.net/data/medias/easyconduite/easyconduiteMac_500.jpg)
+## Prerequisites ##
+Java 11 must be installed.
+
+Can be downloaded in the excellent [AdoptOpenJdk 11](https://adoptopenjdk.net/?variant=openjdk11&jvmVariant=hotspot)
 
